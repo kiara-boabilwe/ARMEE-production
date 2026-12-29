@@ -237,49 +237,6 @@ ul {
   width: 100%;
 }
 
-/* DESKTOP CONTACT BUTTON */
-
-.nav-contact {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 12px;
-
-  padding: 12px 24px;
-
-  background: linear-gradient(
-    115deg,
-    #858585 0%,
-    #F1F0EA 25%,
-    #B8B8B8 48%,
-    #FFFFFF 65%,
-    #858585 100%
-  );
-
-  color: var(--black);
-  border: 1px solid var(--silver);
-
-  font-size: 0.84rem;
-  font-weight: 700;
-  letter-spacing: 0.04em;
-
-  transition:
-    transform 0.35s ease,
-    box-shadow 0.35s ease;
-}
-
-.nav-contact:hover {
-  transform: translateY(-2px);
-
-  box-shadow:
-    0 8px 25px rgba(184,184,184,0.2);
-}
-
-.menu-toggle {
-  display: none;
-}
-
-
 /* 5. HOMEPAGE HERO */
 
 .hero {
