@@ -1,0 +1,66 @@
+/* =========================================
+   ARMEE PROD.
+   ANIMATIONS STYLESHEET
+========================================= */
+
+
+/* =========================================
+   1. SCROLL REVEAL ANIMATIONS
+========================================= */
+
+/* Elements remain visible without JavaScript */
+
+.reveal {
+  opacity: 1;
+  transform: none;
+}
+
+
+/* Initial hidden position when JavaScript is ready */
+
+.js-ready .reveal {
+  opacity: 0;
+  transform: translateY(28px);
+
+  transition:
+    opacity 0.8s ease,
+    transform 0.8s ease;
+}
+
+
+/* Final visible position */
+
+.js-ready .reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+/* =========================================
+   2. REDUCED MOTION ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .js-ready .reveal {
+    opacity: 1;
+    transform: none;
+  }
+
+  .hero-metal {
+    transform: none;
+  }
+
+}
