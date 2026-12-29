@@ -1,45 +1,595 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>ARMEE production</title>
-    <link rel="icon" type="image/x-icon" href="favicon.ico">
-    <link rel="stylesheet" type="text/css" href="styles.css">
-    <script src="navigation.js" defer></script>
+  <meta charset="UTF-8">
+
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+  <meta name="description"
+        content="ARMEE PROD. is a Botswana-based creative talent, management and production company connecting talent, culture and opportunities.">
+
+  <meta name="theme-color" content="#090909">
+
+  <title>ARMEE PROD. | Talent. Culture. Production.</title>
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <script src="js/script.js" defer></script>
 </head>
+
 <body>
-    <header>
-        <h1>Welcome to ARMEE production</h1>
-    </header>
-    <nav>
-        <ul>
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#services">Services</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
+
+  <!-- ACCESSIBILITY: SKIP LINK -->
+  <a class="skip-link" href="#main-content">
+    Skip to main content
+  </a>
+
+
+  <!-- ========================= -->
+  <!-- NAVIGATION -->
+  <!-- ========================= -->
+
+  <header class="site-header">
+
+    <nav class="navbar container"
+         aria-label="Main navigation">
+
+      <!-- OFFICIAL BRANDING -->
+      <a href="#home" class="brand" aria-label="ARMEE PROD. Home">
+
+        <img
+          src="assets/images/armee-logo.png"
+          alt=""
+          class="brand-logo"
+          onerror="this.hidden=true"
+        >
+
+        <span class="brand-name">ARMEE PROD.</span>
+
+      </a>
+
+
+      <!-- MOBILE MENU BUTTON -->
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="nav-links"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+
+      <!-- NAVIGATION LINKS -->
+      <ul class="nav-links" id="nav-links">
+
+        <li>
+          <a href="#home" class="nav-link active">
+            Home
+          </a>
+        </li>
+
+        <li>
+          <a href="#about" class="nav-link">
+            About
+          </a>
+        </li>
+
+        <li>
+          <a href="#productions" class="nav-link">
+            Productions
+          </a>
+        </li>
+
+        <li>
+          <a href="#journal" class="nav-link">
+            Journal / Archive
+          </a>
+        </li>
+
+        <li>
+          <a href="#collaborate" class="nav-link">
+            Collaborate
+          </a>
+        </li>
+
+        <li>
+          <a href="#contact" class="nav-contact">
+            Contact
+          </a>
+        </li>
+
+      </ul>
+
     </nav>
-    <main>
-        <section id="home">
-            <h2>Home</h2>
-            <p>This is the home section.</p>
-        </section>
-        <section id="about">
-            <h2>About</h2>
-            <p>This is the about section.</p>
-        </section>
-        <section id="services">
-            <h2>Services</h2>
-            <p>This is the services section.</p>
-        </section>
-        <section id="contact">
-            <h2>Contact</h2>
-            <p>This is the contact section.</p>
-        </section>
-    </main>
-    <footer>
-        <p>&copy; 2023 ARMEE. All rights reserved.</p>
-    </footer>
+
+  </header>
+
+
+
+  <main id="main-content">
+
+    <!-- ========================= -->
+    <!-- HERO SECTION -->
+    <!-- ========================= -->
+
+    <section class="hero" id="home">
+
+      <!-- DECORATIVE METALLIC ELEMENT -->
+      <div class="hero-metal" aria-hidden="true">
+        <div class="metal-ring metal-ring-one"></div>
+        <div class="metal-ring metal-ring-two"></div>
+        <div class="metal-glow"></div>
+      </div>
+
+
+      <div class="container hero-content">
+
+        <div class="hero-text reveal">
+
+          <p class="eyebrow">
+            BOTSWANA · CREATIVE INDUSTRIES · GLOBAL VISION
+          </p>
+
+          <h1>
+            ARMEE
+            <span>PROD.</span>
+          </h1>
+
+          <h2>
+            Talent. Culture. Production.
+          </h2>
+
+          <p class="hero-description">
+            Building opportunities beyond limitations.
+          </p>
+
+
+          <div class="hero-actions">
+
+            <a href="#about" class="btn btn-metal">
+              EXPLORE ARMEE
+              <span aria-hidden="true">↗</span>
+            </a>
+
+            <a href="#collaborate" class="text-link">
+              WORK WITH US
+              <span aria-hidden="true">↗</span>
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <div class="hero-bottom container">
+
+        <span>CREATIVITY WITHOUT LIMITATIONS</span>
+
+        <a href="#about" class="scroll-indicator">
+          SCROLL TO EXPLORE
+          <span aria-hidden="true">↓</span>
+        </a>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- ========================= -->
+    <!-- ABOUT INTRODUCTION -->
+    <!-- ========================= -->
+
+    <section class="section about-section" id="about">
+
+      <div class="container">
+
+        <div class="section-label reveal">
+          <span class="label-line"></span>
+          WHO WE ARE
+        </div>
+
+
+        <div class="about-grid">
+
+          <div class="about-heading reveal">
+
+            <h2>
+              MORE THAN
+              <span>A COMPANY.</span>
+              A MOVEMENT.
+            </h2>
+
+          </div>
+
+
+          <div class="about-content reveal">
+
+            <p class="lead-text">
+              ARMEE PROD. is a creative talent,
+              management and production company
+              connecting people, culture and
+              opportunities.
+            </p>
+
+            <p>
+              We exist to create opportunities for
+              individuals whose creativity, ambition
+              and potential deserve a platform.
+            </p>
+
+            <p>
+              Through talent development, creative
+              production and strategic collaborations,
+              we bring people together to build
+              something greater.
+            </p>
+
+            <a href="#services" class="inline-link">
+              DISCOVER WHAT WE DO
+              <span aria-hidden="true">↗</span>
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- ========================= -->
+    <!-- SERVICES -->
+    <!-- ========================= -->
+
+    <section class="section services-section" id="services">
+
+      <div class="container">
+
+        <div class="section-heading reveal">
+
+          <div>
+            <p class="section-kicker">OUR CAPABILITIES</p>
+            <h2>WHAT WE DO.</h2>
+          </div>
+
+          <p class="section-intro">
+            Four disciplines. One creative movement.
+          </p>
+
+        </div>
+
+
+        <div class="services-grid">
+
+          <article class="service-card reveal">
+
+            <span class="service-number">01</span>
+
+            <h3>ARMEE TALENT</h3>
+
+            <p>
+              Talent discovery, representation,
+              management and development.
+            </p>
+
+            <span class="service-arrow" aria-hidden="true">↗</span>
+
+          </article>
+
+
+          <article class="service-card reveal">
+
+            <span class="service-number">02</span>
+
+            <h3>ARMEE CREATIVE</h3>
+
+            <p>
+              Creative direction, design, photography,
+              videography and content development.
+            </p>
+
+            <span class="service-arrow" aria-hidden="true">↗</span>
+
+          </article>
+
+
+          <article class="service-card reveal">
+
+            <span class="service-number">03</span>
+
+            <h3>ARMEE PRODUCTIONS</h3>
+
+            <p>
+              Events, performances, showcases,
+              campaigns and cultural experiences.
+            </p>
+
+            <span class="service-arrow" aria-hidden="true">↗</span>
+
+          </article>
+
+
+          <article class="service-card reveal">
+
+            <span class="service-number">04</span>
+
+            <h3>ARMEE COLLABORATIONS</h3>
+
+            <p>
+              Partnerships, networking, brand
+              relationships and cross-industry
+              opportunities.
+            </p>
+
+            <span class="service-arrow" aria-hidden="true">↗</span>
+
+          </article>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- ========================= -->
+    <!-- PRODUCTIONS -->
+    <!-- ========================= -->
+
+    <section class="section productions-section" id="productions">
+
+      <div class="container">
+
+        <div class="section-heading reveal">
+
+          <div>
+            <p class="section-kicker">OUR CREATIVE OUTPUT</p>
+            <h2>PRODUCTIONS.</h2>
+          </div>
+
+          <p class="section-intro">
+            Creating experiences, stories and
+            opportunities through production.
+          </p>
+
+        </div>
+
+
+        <div class="production-grid">
+
+          <article class="production-card reveal">
+
+            <div class="production-image fashion-image">
+
+              <img
+                src="assets/images/production-fashion.jpg"
+                alt="Fashion production portfolio imagery"
+                loading="lazy"
+                onerror="this.hidden=true"
+              >
+
+              <span class="production-tag">
+                FASHION & CREATIVE CAMPAIGNS
+              </span>
+
+            </div>
+
+            <div class="production-info">
+
+              <h3>Fashion & Creative Campaigns</h3>
+
+              <p>
+                Creative direction, visual storytelling
+                and editorial production.
+              </p>
+
+            </div>
+
+          </article>
+
+
+          <article class="production-card reveal">
+
+            <div class="production-image music-image">
+
+              <img
+                src="assets/images/production-music.jpg"
+                alt="Live performance portfolio imagery"
+                loading="lazy"
+                onerror="this.hidden=true"
+              >
+
+              <span class="production-tag">
+                EVENTS & EXPERIENCES
+              </span>
+
+            </div>
+
+            <div class="production-info">
+
+              <h3>Events & Experiences</h3>
+
+              <p>
+                Live performances, cultural experiences
+                and creative showcases.
+              </p>
+
+            </div>
+
+          </article>
+
+        </div>
+
+        <p class="portfolio-note">
+          Portfolio categories shown for preview.
+          Confirmed ARMEE projects will be added here.
+        </p>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- ========================= -->
+    <!-- JOURNAL -->
+    <!-- ========================= -->
+
+    <section class="section journal-section" id="journal">
+
+      <div class="container journal-grid">
+
+        <div class="reveal">
+
+          <p class="section-kicker">
+            STORIES & CULTURE
+          </p>
+
+          <h2>
+            JOURNAL
+            <span>/ ARCHIVE.</span>
+          </h2>
+
+        </div>
+
+
+        <div class="journal-content reveal">
+
+          <p>
+            A growing archive of creative expression,
+            cultural moments, productions, people
+            and ideas.
+          </p>
+
+          <p>
+            Documenting the movement as it evolves.
+          </p>
+
+          <span class="coming-soon">
+            EDITORIAL ARCHIVE IN DEVELOPMENT
+          </span>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- ========================= -->
+    <!-- COLLABORATE -->
+    <!-- ========================= -->
+
+    <section class="collaborate-section" id="collaborate">
+
+      <div class="collaborate-metal" aria-hidden="true"></div>
+
+      <div class="container collaborate-content reveal">
+
+        <p class="section-kicker">
+          THE NEXT MOVE STARTS HERE
+        </p>
+
+        <h2>
+          LET'S BUILD
+          <span>SOMETHING.</span>
+        </h2>
+
+        <p>
+          Whether you're an artist, creative, brand,
+          business or industry professional, ARMEE
+          welcomes opportunities to collaborate
+          and create meaningful work.
+        </p>
+
+        <a href="#contact" class="btn btn-metal">
+          START A CONVERSATION
+          <span aria-hidden="true">↗</span>
+        </a>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+
+  <!-- ========================= -->
+  <!-- FOOTER -->
+  <!-- ========================= -->
+
+  <footer class="site-footer" id="contact">
+
+    <div class="container footer-top">
+
+      <div class="footer-brand">
+
+        <h2>ARMEE PROD.</h2>
+
+        <p>
+          Talent. Culture. Production.
+        </p>
+
+        <span>
+          Building opportunities beyond limitations.
+        </span>
+
+      </div>
+
+
+      <div class="footer-details">
+
+        <h3>OPERATING MARKETS</h3>
+
+        <p>Botswana</p>
+        <p>South Africa</p>
+        <p>United Kingdom</p>
+
+      </div>
+
+
+      <div class="footer-details">
+
+        <h3>CONNECT</h3>
+
+        <p>
+          Official contact details and social links
+          will be added once confirmed.
+        </p>
+
+      </div>
+
+    </div>
+
+
+    <div class="container footer-bottom">
+
+      <span>
+        &copy; <span id="current-year"></span>
+        ARMEE PROD. All rights reserved.
+      </span>
+
+      <span>
+        TALENT. CULTURE. PRODUCTION.
+      </span>
+
+    </div>
+
+  </footer>
+
 </body>
 </html>
